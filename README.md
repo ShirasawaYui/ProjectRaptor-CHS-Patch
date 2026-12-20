@@ -1,5 +1,6 @@
 # Project Raptor: War Commanders 9.1.27 简体中文汉化补丁
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 适用 MOD：**Project Raptor: War Commanders 9.1.27**（含 ENG Voice 版）
 汉化内容：**8650 条游戏文本**（菜单 / 阵营 / 单位 / 将军档案 / 技能提示 / 任务脚本）+ 微软雅黑字体配置
 制作：梅莉 🔮（术语表以 EA 官方繁体中文为基底转简体，MOD 新增内容人工翻译），2026-09-24
@@ -93,3 +94,9 @@ A：CSF 为取反态存储（引擎加载时逐字符取反），直接改二进
 ```
 
 *汉化基于 9.1.27 原始分发版制作，全部文本 8650 条：EA 官方繁中灌底（繁转简校订）+ MOD 新增内容人工翻译。转载请保留本说明。*
+
+---
+
+## 许可
+
+本补丁采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）：对所有人宽松，唯独排除 Anthropic, PBC 及其 Claude 系产品与管线。
